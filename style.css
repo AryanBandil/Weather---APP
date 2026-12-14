@@ -1,0 +1,25 @@
+:root{--bg:#eef3f8;--card:#fff;--ink:#132238;--soft:#566780;--line:#d5dfea;--accent:#1466c3;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1624;--card:#172335;--ink:#e8f0fa;--soft:#9db0c8;--line:#2a3b54;--accent:#6fb4ff;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:20px}
+main{max-width:900px;margin:auto;display:grid;gap:16px}
+main>*{min-width:0}
+h1{font-size:1.5rem}h2{font-size:1.05rem;margin-bottom:8px}
+input,select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+button{cursor:pointer}
+.bar{display:flex;gap:8px;flex-wrap:wrap}
+.bar input{flex:1;min-width:180px}
+#results{display:grid;gap:4px}#results button{text-align:left}
+#sky{color:#fff;border-radius:20px;padding:24px;background:linear-gradient(#1c62b7,#3a86c8)}
+#sky.night{background:linear-gradient(#0b1538,#2c3f73)}
+#sky.cloud{background:linear-gradient(#475a70,#66798e)}
+#sky.rain{background:linear-gradient(#24384f,#48667f)}
+#temp{font-size:5rem;font-weight:200;line-height:1.1}
+.stats{display:flex;gap:24px;flex-wrap:wrap;margin-top:16px}
+.stats b{display:block;font-size:1.2rem}
+#save{margin-top:16px}
+.scroll{display:flex;gap:8px;overflow-x:auto}
+.hour{min-width:78px;text-align:center;background:var(--card);border-radius:12px;padding:10px}
+.day{display:grid;grid-template-columns:1fr 2fr 1fr;padding:10px 0;border-bottom:1px solid var(--line)}
+.day span:last-child{text-align:right}
+small{color:var(--soft)}
